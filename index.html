@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task-01 — WELCOME TO OUR SITE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="siteHeader" class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">🌙</div>
+        <div class="brand-text">
+          <div class="brand-name">Mahek</div>
+          <div class="brand-sub">Task-01</div>
+        </div>
+      </div>
+
+      <nav id="mainNav" class="nav">
+        <ul class="nav-list" id="navList">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="hamburger" class="hamburger" aria-expanded="false">☰</button>
+    </div>
+
+    <div id="mobileDrawer" class="drawer" aria-hidden="true">
+      <div class="drawer-inner">
+        <button id="drawerClose" class="drawer-close">✕</button>
+        <ul class="drawer-list">
+          <li><a href="#home" class="drawer-link">Home</a></li>
+          <li><a href="#features" class="drawer-link">Features</a></li>
+          <li><a href="#about" class="drawer-link">About</a></li>
+          <li><a href="#contact" class="drawer-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h1>WELCOME TO OUR SITE</h1>
+        <p class="lead">Navigation menu changes style on scroll and hover. Fully responsive and fixed at top.</p>
+        <a class="cta" href="#features">Explore Features</a>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card"></div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Features</h2>
+
+        <div class="feature-grid">
+          <div class="feature-card" data-key="fixed-nav" tabindex="0">
+            <div class="feature-title">Fixed Navigation</div>
+            <div class="feature-detail">The navigation bar stays visible while you scroll so users can jump anywhere quickly.</div>
+          </div>
+
+          <div class="feature-card" data-key="scroll-style" tabindex="0">
+            <div class="feature-title">Scroll Style Change</div>
+            <div class="feature-detail">Navbar background and padding adjust after scrolling to keep focus on content.</div>
+          </div>
+
+          <div class="feature-card" data-key="hover-effects" tabindex="0">
+            <div class="feature-title">Hover Effects</div>
+            <div class="feature-detail">Menu items and cards have subtle hover animations to make the UI feel responsive.</div>
+          </div>
+
+          <div class="feature-card" data-key="mobile-drawer" tabindex="0">
+            <div class="feature-title">Mobile Drawer</div>
+            <div class="feature-detail">A friendly mobile menu (drawer) opens for smaller screens — accessible and keyboard-friendly.</div>
+          </div>
+
+          <div class="feature-card" data-key="smooth-scroll" tabindex="0">
+            <div class="feature-title">Smooth Scroll</div>
+            <div class="feature-detail">Click a nav link and the page scrolls smoothly to the section for a polished experience.</div>
+          </div>
+
+          <div class="feature-card" data-key="animated-cards" tabindex="0">
+            <div class="feature-title">Animated Cards</div>
+            <div class="feature-detail">Feature cards animate into view when you scroll, adding movement and polish.</div>
+          </div>
+
+          <div class="feature-card" data-key="glow-focus" tabindex="0">
+            <div class="feature-title">Purple Glow Focus</div>
+            <div class="feature-detail">Inputs and focusable elements get a purple glowing border to improve visibility and style.</div>
+          </div>
+
+          <div class="feature-card" data-key="contact-form" tabindex="0">
+            <div class="feature-title">Contact Form</div>
+            <div class="feature-detail">A simple contact form that can be hooked to a backend to send messages and confirmations.</div>
+          </div>
+        </div>
+
+        <div id="featureExplain" class="feature-explain" aria-live="polite">
+          <p>Click any feature card to read more about it here.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>This landing page is created with HTML, CSS and JavaScript. It includes scroll detection, hover effects and responsive design.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Email: <strong>mahekjhaveri5@gmail.com</strong></p>
+        <form class="contact-form" id="contactForm">
+          <input type="text" name="name" placeholder="Name" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <input type="tel" name="phone" placeholder="Phone">
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+        <div id="contactMsg" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Mahek — Task-01 Demo</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
